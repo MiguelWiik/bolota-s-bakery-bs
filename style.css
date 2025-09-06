@@ -1,0 +1,94 @@
+.carousel-item img {
+    height: 600px;
+    object-fit: cover;
+}
+
+h1 {
+    font-family: "Pompiere", sans-serif !important;
+}
+
+.navbar {
+    background-color: #0c380e;
+}
+
+#cabecalho .nav .nav-link.active {
+    background-color: #fff;
+    color: #1e3932;
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-cardapio .nav-link.active:hover {
+    color: #fff;
+}
+
+body {
+    font-family: Roboto, sans-serif;
+}
+
+.navbar-toggler {
+    background-color: #d4e9e2;
+}
+
+.section-title {
+    font-family: "Cormorant Garamond", serif;
+}
+
+.tab-pane h5 {
+    font-family: "Pompiere", sans-serif !important; /*"Raleway", sans-serif;*/
+    font-size: 2rem;
+}
+
+.tab-pane p {
+
+}
+
+#sobre-o-restaurante, #cardapio {
+    background-color: #d4e9e2;
+}
+
+#interno-padaria {
+    height: 350px;
+    object-fit: cover;
+}
+
+#eventos img {
+    height: 280px;
+    object-fit: cover;
+    object-position: 100% 70%;
+}
+
+#cardapio img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.text-colored {
+    color: #1e3932;
+}
+
+.nav-cardapio .nav-link.active,
+#fale-conosco button {
+    background-color: #1e3932;
+    color: #fff;
+}
+
+.nav-cardapio .nav-link:hover {
+    color: #1e3932;
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.social-links li a {
+    text-decoration: none;
+}
+
+@media (max-width: 767px) {
+    .carousel-item img {
+        height: 280px;
+    }
+}

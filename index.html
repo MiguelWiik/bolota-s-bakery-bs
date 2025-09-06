@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolota's Bakery</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Pompiere&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<!--Navbar-->
+
+<body>
+    <header id="cabecalho" class="navbar navbar-expand-lg sticky-top p-4">
+        <div class="container">
+            <h1 class="navbar-brand m-0 section-title fs-1">Bolota's Bakery</h1>
+            <button type="button" class="navbar-toggler" data-bs-target="#menu-navegacao" data-bs-toggle="collapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex">
+                    <li class="nav-item fw-bold">
+                        <a href="#sobre-o-restaurante" class="nav-link">
+                            <i class="bi bi-house-door me-1"></i>
+                            Sobre a padaria
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#eventos" class="nav-link">
+                            <i class="bi bi-calendar-check me-1"></i>
+                            Eventos
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#cardapio" class="nav-link">
+                            <i class="bi bi-card-text me-1"></i>
+                            Nosso cardápio
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#fale-conosco" class="nav-link">
+                            <i class="bi bi-chat-left-text me-1"></i>
+                            Fale conosco
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!--Carousel-->
+    <div data-bs-spy="scroll" data-bs-target="#cabecalho" data-bs-smooth-scroll="true">
+        <section id="sobre-o-restaurante">
+            <div class="carousel slide" data-bs-ride="true" id="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="3000">
+                        <img src="./img/pexels-igor-ovsyannykov-56123-205961.jpg" alt="Bancada de Doces"
+                            class="d-block w-100">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="./img/pexels-ccshot-32283671.jpg" alt="Café latte" class="d-block w-100">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="./img/chocolate-cream-cake-uhd-4k-wallpaper.jpg" alt="Torta Holandesa"
+                            class="d-block w-100">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="./img/pexels-pixabay-461060.jpg" alt="Ciabatta" class="d-block w-100">
+                    </div>
+                </div>
+                <button type="button" class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#carousel">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button type="button" class="carousel-control-next" data-bs-slide="next" data-bs-target="#carousel">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-slide-to="0" data-bs-target="#carousel" class="active"></button>
+                    <button type="button" data-bs-slide-to="1" data-bs-target="#carousel"></button>
+                    <button type="button" data-bs-slide-to="2" data-bs-target="#carousel"></button>
+                    <button type="button" data-bs-slide-to="3" data-bs-target="#carousel"></button>
+                </div>
+            </div>
+            <div class="py-5">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img src="./img/pexels-zvolskiy-2253643.jpg" id="interno-padaria"
+                                class="d-block w-100 rounded" alt="Foto do espaço interno da padaria">
+                        </div>
+                        <div class="col-md-7 mt-3 mt-md-0">
+                            <h2 class="section-title">Sobre <span class="text-colored">a padaria</span></h2>
+                            <p>
+                                Na Bolota's Bakery, usamos farinha, fermento e tempo para criar pães, doces e salgados
+                                com sabor de verdade. Tudo é feito artesanalmente, todos os dias, para você sentir o
+                                carinho da padaria de antigamente com um toque especial.
+                            </p>
+                            <h3 class="section-title">Sobre <span class="text-colored">o espaço</span></h3>
+                            <p>
+                                Venha se sentir em casa! Nosso ambiente é acolhedor e cheio de personalidade, perfeito
+                                para um café rápido, um encontro descontraído ou apenas para apreciar a simplicidade de
+                                um pão quentinho na saída do forno.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="eventos" class="py-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center">Para todas <span class="text-colored">as ocasiões</span></h2>
+                </div>
+                <div class="row mt-4">
+                    <div class="col-md-4">
+                        <img src="https://static01.nyt.com/images/2018/05/13/magazine/13OnDessert/13OnDessert-jumbo-v2.jpg"
+                            alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-4">
+                            <i class="bi bi-cake2-fill"></i>
+                            Aniversários & Festas Infantis
+                        </h3>
+                        <p>
+                            Deixe a gente cuidar da parte mais gostosa e divertida da festa! Criamos bolos temáticos
+                            irresistíveis, docinhos encantadores e salgados assados que são pura alegria. Tudo feito com
+                            o mesmo carinho de quem recebe amigos em casa, para que a comemoração seja inesquecível para
+                            os pequenos e tranquila para você.
+                        </p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://exal.com.br/wp-content/uploads/2022/02/exalexcelenciaemalimentos_exal_image_672.jpeg"
+                            alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-4">
+                            <i class="bi bi-cup-hot-fill"></i>
+                            Coffee Break Corporativo
+                        </h3>
+                        <p>
+                            Eleve o nível das suas reuniões e eventos. Oferecemos coffee breaks premium com cafés
+                            especiais, sucos naturais, pães fresquinhos recheados e doces caseiros. Uma pausa saborosa e
+                            de qualidade que motiva a equipe, impressiona clientes e transforma uma simples reunião em
+                            um momento de verdadeiro deleite.
+                        </p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://static01.nyt.com/images/2024/12/25/multimedia/25bakeries9-pmjz/24bakeries9-pmjz-articleLarge.jpg?quality=75&auto=webp&disable=upscale"
+                            alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-4">
+                            <i class="bi bi-calendar-day"></i>
+                            Eventos Temáticos e Degustações
+                        </h3>
+                        <p>
+                            Vá além do café e pão. Realizamos experiências únicas como Noites de Vinhos e Queijos,
+                            Brunches de Domingo e Workshops de Pão Artesanal. Ideal para quem busca sofisticação
+                            descontraída, networking em um ambiente acolhedor ou simplesmente aprender e saborear coisas
+                            boas ao lado de pessoas especiai
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cardapio" class="py-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center mb-5">
+                        Nosso <span class="text-colored">cardápio</span>
+                    </h2>
+                </div>
+                <div class="row">
+                    <aside class="col-md-2">
+                        <nav class="nav nav-pills flex-column nav-cardapio">
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#paes-artesanais"
+                                class="fw-bold text-start nav-link text-colored active">Pães artesanais</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#sanduiches"
+                                class="fw-bold text-start nav-link text-colored">Sanduíches e lanches</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#doces"
+                                class="fw-bold text-start nav-link text-colored">Doces e bolos</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#bebidas-quentes"
+                                class="fw-bold text-start nav-link text-colored">Bebidas quentes</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#bebidas-geladas"
+                                class="fw-bold text-start nav-link text-colored">Bebidas geladas</button>
+                        </nav>
+                    </aside>
+                    <div class="col-md-10">
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="paes-artesanais">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img src="https://images.pexels.com/photos/2661996/pexels-photo-2661996.jpeg"
+                                            alt="Pão rústico de fermentação natural" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Pão rústico</h5>
+                                        <p>Casca crocante e miolo denso. Fermentação natural.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://images.pexels.com/photos/600620/pexels-photo-600620.jpeg"
+                                            alt="Pão italiano de fermentação natural" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Pão italiano</h5>
+                                        <p>Tradicional e versátil. Perfeito para sanduíches.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://images.pexels.com/photos/30666785/pexels-photo-30666785.jpeg"
+                                            alt="Ciabatta" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Ciabatta</h5>
+                                        <p>Textura aerada e casca fina. Ideal para rechear</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://i0.wp.com/marilenaskitchen.com/wp-content/uploads/2024/04/Focaccia-with-caramelized-onions.jpg?ssl=1"
+                                            alt="Focaccia com cebola caramelizada" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Focaccia com cebola caramelizada</h5>
+                                        <p>Macia e saborosa. Toque adocicado</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://images.pexels.com/photos/2135/food-france-morning-breakfast.jpg"
+                                            alt="Croissant" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Croissant</h5>
+                                        <p>Folhado e dourado. Crocante por fora, macio por dentro.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="sanduiches">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img src="https://images.pexels.com/photos/7390/pexels-photo.jpg"
+                                            style="object-position: 100% 100%;"
+                                            alt="Croissant recheado com carne e salada" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Croissant recheado com carne e salada</h5>
+                                        <p>Combinação original e saborosa.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://images.pexels.com/photos/20718482/pexels-photo-20718482.jpeg"
+                                            alt="Ciabatta recheada com tomate seco, rucula e mussarela de búfula"
+                                            class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Ciabatta recheada com tomate seco, rucula
+                                            e mussarela de búfula</h5>
+                                        <p>Sabores intensos e frescos.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://static1.squarespace.com/static/5861a83d6b8f5b1c08e25f09/58628baa15d5dbc399350d7b/58727df03a0411b6dbce80d0/1483926078034/French-Dip-Final.jpg?format=1500w"
+                                            alt="Sanduíche de pernil na chapa" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Sanduíche de pernil na chapa</h5>
+                                        <p>Pernil suculento, grelhado na chapa.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://ficouassim.com/wp-content/uploads/2022/12/imagem_2022-12-08_133808420.png"
+                                            alt="Torta de frango com requeijão" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Torta de frango com requeijão</h5>
+                                        <p>Recheio cremoso e massa folhada.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://catracalivre.com.br/wp-content/uploads/2023/12/istock-155388694-1.jpg"
+                                            alt="Misto quente" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Misto quente</h5>
+                                        <p>Queijo derretido e presunto. Simples e perfeito.</p>s
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="doces">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img src="https://images.pexels.com/photos/30922280/pexels-photo-30922280.jpeg"
+                                            alt="Sonho de creme" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Sonho de creme</h5>
+                                        <p>Massa fofa recheado com creme padrão.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://images.pexels.com/photos/33687988/pexels-photo-33687988.jpeg"
+                                            alt="Cinnamon roll" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Croissant doce recheado com banana e
+                                            morango</h5>
+                                        <p>Folhado doce com frutas frescas</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://images.pexels.com/photos/30699756/pexels-photo-30699756.jpeg"
+                                            alt="Fatia de bolo de chocolate" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Fatia de bolo de chocolate</h5>
+                                        <p>Clássico intenso</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://everythingjustbaked.com/wp-content/uploads/DSC_6812-scaled.webp"
+                                            alt="Cookie" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Cookie</h5>
+                                        <p>Crocante por fora, macio por dentro. Pedaços de chocolate.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://www.abakingjourney.com/wp-content/uploads/2022/11/Coffee-Cinnamon-Rolls-Feature1.jpg"
+                                            alt="Cinnamon roll" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Cinnamon roll</h5>
+                                        <p>Massa canelada e açucarada. Cobertura cremosa.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="bebidas-quentes">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Caf%C3%A9_coado.jpg/1200px-Caf%C3%A9_coado.jpg"
+                                            alt="Café coado" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Café coado</h5>
+                                        <p>Tradicional e aromático. Feito na hora.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="./img/LGS151-CAPPUCCINO.jpg" alt="Capuccino" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Capuccino</h5>
+                                        <p>Espresso, leite vaporizado e espuma. Canela opcional.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://www.mococa.com.br/wp-content/uploads/2022/03/2313456.png"
+                                            alt="Chocolate quente" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Chocolate quente</h5>
+                                        <p>Cremoso e intenso. Feito com chocolate real.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="bebidas-geladas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img src="https://images.themodernproper.com/production/posts/IcedTea_8.jpg?w=960&h=960&q=82&fm=jpg&fit=crop&dm=1716306653&s=e7e37b87126eaafc95ddb53435ba341e"
+                                            alt="Chá gelado" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Chá gelado</h5>
+                                        <p>Refrescante e leve. Toque de limão.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://cdn.shopify.com/s/files/1/0060/7512/files/limonada_casera_1024x1024.jpg?v=1691089982"
+                                            alt="Limonada" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Limonada</h5>
+                                        <p>Equilibrada entre doce e azedo. Geladinha.</p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img src="https://s2-oglobo.glbimg.com/ZApljmQ4nhcFGodV6aqeVlry8tg=/0x528:3024x3429/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/i/i/ReWBR4SQeiAT3mSIQ0jQ/nicole-wilcox-uudkyyn4-by-unsplash.jpg"
+                                            alt="Água com gás" class="d-block w-100" />
+                                        <h5 class="text-colored fw-bold mt-2">Água com gás</h5>
+                                        <p>Refrescante, acompanha fatias de limão.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="fale-conosco" class="py-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center">Fale <span class="text-colored">conosco</span></h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-7 mb-5">
+                        <form>
+                            <div class="mb-3">
+                                <label for="nome" class="form-label fw-bold text-colored">Seu nome</label>
+                                <input type="text" id="nome" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-bold text-colored">Seu e-mail</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="telefone" class="form-label fw-bold text-colored">Seu telefone
+                                    (opcional)</label>
+                                <input type="tel" id="telefone" class="form-control">
+                            </div>
+                            <div class="mb-3 form-group">
+                                <label for="mensagem" class="form-label fw-bold text-colored resize-none">Sua
+                                    mensagem</label>
+                                <textarea id="mensagem" style="resize: none;" class="form-control" required></textarea>
+                            </div>
+                            <button type="submit" class="btn fw-bold">Enviar</button>
+                        </form>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="row">
+                            <h3 class="section-title fs-4 text-colored">
+                                <i class="bi bi-hand-thumbs-up-fill"></i>
+                                Redes sociais
+                            </h3>
+                            <ul class="social-links">
+                                <li class="fs-5">
+                                    <a href="#">
+                                        <i class="bi bi-facebook text-colored"></i>
+                                    </a>
+                                </li>
+                                <li class="fs-5 mx-1">
+                                    <a href="#">
+                                        <i class="bi bi-instagram text-colored"></i>
+                                    </a>
+                                </li>
+                                <li class="fs-5">
+                                    <a href="#">
+                                        <i class="bi bi-whatsapp text-colored"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="row mt-4">
+                            <h3 class="section-title fs-4 text-colored">
+                                <i class="bi bi-cursor-fill"></i>
+                                Endereço
+                            </h3>
+                            <p>
+                                Bolota's Bakery - Rua das Acácias, 123, Jardim das Flores, São Paulo - SP, CEP:
+                                01234-567
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
